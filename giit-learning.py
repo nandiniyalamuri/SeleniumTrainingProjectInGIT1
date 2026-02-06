@@ -9,4 +9,7 @@ for i in range(2, 50):
         if i % j == 0:  # Check if i is divisible by j
             break       # Not prime
     else:
-        print(i, end=" ")
+        print(i, end=" "
+
+
+#CODE Changes 4
